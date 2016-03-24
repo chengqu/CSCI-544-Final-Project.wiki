@@ -1,4 +1,4 @@
-1.  Create a language model based on word2vec representation. Instead of using words as tokens for building a language model, we could replace it with their word2vec representation. The idea is instead of backing-off to a lower context model, we could use the nearest word (in terms of vector distance) to avoid back-offs. This would enable us to try higher context models (which are usually avoided due to data sparsity issues)
+1.Create a language model based on word2vec representation. Instead of using words as tokens for building a language model, we could replace it with their word2vec representation. The idea is instead of backing-off to a lower context model, we could use the nearest word (in terms of vector distance) to avoid back-offs. This would enable us to try higher context models (which are usually avoided due to data sparsity issues)
 
 2.Given a trained model for a task,  how do you take advantage of a new source of data without retaining your whole model ?
 
